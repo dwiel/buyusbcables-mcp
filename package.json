@@ -1,7 +1,7 @@
 {
   "name": "buyusbcables-mcp",
-  "version": "2.0.0",
-  "description": "MCP server & AgentSkill for buyusbcables.com — 8,753 spec-verified Amazon hardware, cable, motor, bearing, power supply, connector, switch, camera, and wiring products across 27 parametric engineering categories.",
+  "version": "2.1.0",
+  "description": "MCP server & AgentSkill for buyusbcables.com — 19,147 spec-verified Amazon hardware, cable, TV, phone, camera, winch, motor, bearing, power supply, connector, and electronics products across 55 parametric categories.",
   "type": "module",
   "license": "MIT",
   "homepage": "https://www.buyusbcables.com",
@@ -20,6 +20,9 @@
     "electronics",
     "robotics",
     "usb-c",
+    "televisions",
+    "cameras",
+    "motors",
     "bom"
   ],
   "bin": {

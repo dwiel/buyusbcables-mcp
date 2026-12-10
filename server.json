@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.dwiel/buyusbcables",
   "title": "BuyUSBCables Parametric Hardware & Cable Index",
-  "description": "Parametric search across 8,753 verified Amazon hardware, cable, motor, PSU, and bearing parts.",
-  "version": "2.0.0",
+  "description": "Parametric search across 19,147 verified Amazon hardware, cable, TV, phone, camera, winch, motor, and PSU parts (55 categories).",
+  "version": "2.1.0",
   "websiteUrl": "https://www.buyusbcables.com",
   "repository": {
     "url": "https://github.com/dwiel/buyusbcables-mcp",
