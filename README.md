@@ -1,5 +1,7 @@
 # buyusbcables-mcp — Parametric Amazon Hardware & Cable Index for AI Agents
 
+[![dwiel/buyusbcables-mcp MCP server](https://glama.ai/mcp/servers/dwiel/buyusbcables-mcp/badges/score.svg)](https://glama.ai/mcp/servers/dwiel/buyusbcables-mcp)
+
 Free, zero-auth **Model Context Protocol (MCP)** server, **REST JSON API**, and **AgentSkill** over **19,147 LLM-verified Amazon hardware, cable, motor, bearing, power supply, connector, switch, camera, and wiring products** across **55 parametric engineering categories** ([buyusbcables.com](https://www.buyusbcables.com)).
 
 ## Why this exists
